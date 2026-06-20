@@ -1,0 +1,13 @@
+[package]
+name = "rust_example_algorithms"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.80"
+description = "Implementacao de referencia de algoritmos com complexidade documentada."
+authors = ["Engineering Team <engineering@example.com>"]
+license = "MIT"
+repository = "https://git.example.com/rust-example-algorithms"
+keywords = ["reference", "example"]
+readme = "README.md"
+
+[dependencies]
